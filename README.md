@@ -96,31 +96,25 @@ $$m = \frac{1}{\frac{h_0}{d_0} + \frac{h_1}{d_1}} = \frac{d_0 d_1}{h_1 d_0 + h_0
 
 ---
 
-## 🏛️ Layer Architecture & Composition
+## 🏛️ Layer Architecture & 3D Stacking Order
 
 <div align="center">
 
-```mermaid
-graph TD
-    classDef sky fill:#AFB8CA,stroke:#14182A,stroke-width:2px;
-    classDef mon fill:#C3C3CD,stroke:#14182A,stroke-width:2px;
-    classDef pine fill:#9BA9C2,stroke:#14182A,stroke-width:2px;
-    classDef cave fill:#8294B3,stroke:#14182A,stroke-width:2px;
-    classDef fg fill:#E1DEDF,stroke:#14182A,stroke-width:2px;
-
-    L1[Sky Backdrop - Opaque]:::sky --> L2[Side Halls]:::mon
-    L2 --> L3[Stairs Base]:::mon
-    L3 --> L4[Main Hall & Door Monks]:::mon
-    L4 --> L5[Stairs Band 2 + Monks Band 2]:::mon
-    L5 --> L6[Stairs Band 3 + Monks Band 3]:::mon
-    L6 --> L7[Larches - Left & Right Pushed]:::pine
-    L7 --> L8[Twin White Pavilions]:::mon
-    L8 --> L9[Mid Pines - Left & Right]:::pine
-    L9 --> L10[Near Pine Boughs]:::pine
-    L10 --> L11[Cave Group: Lake Island + Rock Walls]:::cave
-    L11 --> L12[Ice Arch 1.75x Zoom]:::fg
-    L12 --> L13[Violet Prayer Flags]:::fg
-```
+| Tier / Depth | Stacking Order (Back to Front) | Parallax Motion Profile | Visual Role |
+| :---: | :--- | :---: | :--- |
+| **01** | `01. Sky Backdrop` (Opaque 16:9) | $y: 0 \to 0 \to -0.12$ | Atmospheric horizon, lilac mountain mist |
+| **02** | `02. Side Wings & Halls` | $y: 0 \to -0.15 \to -0.60$ | White walled temples revealed between trees |
+| **03** | `03. Stairs Base Layer` (Full) | $y: 0 \to -0.10 \to -0.60$ | Continuous foundational stone stairs |
+| **04** | `04. Main Hall & Door Monks` | $y: 0 \to -0.10 \to -0.60$ | Lilac-roofed pagoda & 3 robed entrance monks |
+| **05** | `05. Stairs Band 2` + `Monks Band 2` | $y: 0 \to -0.15 \to -0.63$ | Middle flight (feathered 66%), independent lift |
+| **06** | `06. Stairs Band 3` + `Monks Band 3` | $y: 0 \to -0.20 \to -0.66$ | Foreground steps (feathered 72%), fastest slide |
+| **07** | `07. Larch Trees` (Split Halves) | $y: 0 \to -0.20 \to -0.80$ | Lateral offset $\pm 7\%$ opening viewport center |
+| **08** | `08. Twin White Pavilions` | $y: 0 \to -0.20 \to -0.85$ | Flanking stone towers framing the staircase |
+| **09** | `09. Mid Pine Clusters` (Split Halves) | $y: 0 \to -0.27 \to -0.95$ | Lateral offset $\pm 5\%$, soft bottom fade |
+| **10** | `10. Near Pine Boughs` (Foreground) | $y: 0 \to -0.36 \to -1.20$ | Lateral offset $\pm 6\%$, rapid foreground lift |
+| **11** | `11. Cave Interior & Walls` | $y: 0.22 \to 0.20 \to 0$ | Lake, torii island & permafrost rock walls |
+| **12** | `12. Giant Natural Ice Arch` | $y: 1.00 \to 0.16 \to -0.07$ | Ascends from below, expands $1.75\times$ zoom |
+| **13** | `13. Violet Hanging Prayer Flags` | $y: 0.14 \to 0.14 \to 0$ | Drifting overhead textiles, linear fade ($0.55 \to 0.90$) |
 
 </div>
 
