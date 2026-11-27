@@ -1,0 +1,196 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 860" width="100%" height="100%">
+  <defs>
+    <!-- Background and Glow Filters -->
+    <radialGradient id="cardGlow" cx="50%" cy="30%" r="70%">
+      <stop offset="0%" stop-color="#1E2438"/>
+      <stop offset="100%" stop-color="#0E121E"/>
+    </radialGradient>
+
+    <linearGradient id="lilacBorder" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#AFB8CA" stop-opacity="0.8"/>
+      <stop offset="50%" stop-color="#8294B3" stop-opacity="0.3"/>
+      <stop offset="100%" stop-color="#C3C3CD" stop-opacity="0.8"/>
+    </linearGradient>
+
+    <linearGradient id="neonCyan" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#70A1FF"/>
+      <stop offset="100%" stop-color="#9B51E0"/>
+    </linearGradient>
+
+    <linearGradient id="barSky" x1="0%" y1="0%" x2="100%" y2="0%"><stop offset="0%" stop-color="#8FA8D6"/><stop offset="100%" stop-color="#B2C2E0"/></linearGradient>
+    <linearGradient id="barMonastery" x1="0%" y1="0%" x2="100%" y2="0%"><stop offset="0%" stop-color="#A599C8"/><stop offset="100%" stop-color="#CBBFE8"/></linearGradient>
+    <linearGradient id="barStairs" x1="0%" y1="0%" x2="100%" y2="0%"><stop offset="0%" stop-color="#5B78A8"/><stop offset="100%" stop-color="#8FAFD9"/></linearGradient>
+    <linearGradient id="barTrees" x1="0%" y1="0%" x2="100%" y2="0%"><stop offset="0%" stop-color="#4E8C94"/><stop offset="100%" stop-color="#73B8BF"/></linearGradient>
+    <linearGradient id="barCave" x1="0%" y1="0%" x2="100%" y2="0%"><stop offset="0%" stop-color="#3D507A"/><stop offset="100%" stop-color="#6076A6"/></linearGradient>
+    <linearGradient id="barArch" x1="0%" y1="0%" x2="100%" y2="0%"><stop offset="0%" stop-color="#7868B8"/><stop offset="100%" stop-color="#A694EB"/></linearGradient>
+    <linearGradient id="barFlags" x1="0%" y1="0%" x2="100%" y2="0%"><stop offset="0%" stop-color="#9656A8"/><stop offset="100%" stop-color="#D48CE8"/></linearGradient>
+
+    <filter id="dropShadow" x="-10%" y="-10%" width="120%" height="130%">
+      <feDropShadow dx="0" dy="6" stdDeviation="5" flood-color="#000000" flood-opacity="0.5"/>
+    </filter>
+  </defs>
+
+  <style>
+    .title { font-family: 'Segoe UI', system-ui, -apple-system, sans-serif; font-weight: 700; fill: #E1DEDF; letter-spacing: 2px; }
+    .subtitle { font-family: 'Segoe UI', system-ui, -apple-system, sans-serif; font-size: 13px; fill: #AFB8CA; letter-spacing: 1.5px; }
+    .tier-badge { font-family: 'Segoe UI', system-ui, sans-serif; font-size: 11px; font-weight: 700; fill: #14182A; }
+    .layer-name { font-family: 'Segoe UI', system-ui, sans-serif; font-size: 13.5px; font-weight: 600; fill: #FFFFFF; }
+    .layer-role { font-family: 'Segoe UI', system-ui, sans-serif; font-size: 12px; fill: #AFB8CA; }
+    .motion-pill { font-family: 'Courier New', monospace; font-size: 11px; font-weight: 600; fill: #A4B3D6; }
+    .card-row { transition: all 0.3s ease; }
+    .card-row:hover { filter: brightness(1.18); }
+  </style>
+
+  <!-- Outer container card -->
+  <rect x="15" y="15" width="870" height="830" rx="18" fill="url(#cardGlow)" stroke="url(#lilacBorder)" stroke-width="1.8" filter="url(#dropShadow)"/>
+
+  <!-- Header -->
+  <text x="450" y="58" text-anchor="middle" class="title" font-size="20">❄️ 13-LAYER CINEMATIC DEPTH COMPOSITION ❄️</text>
+  <text x="450" y="80" text-anchor="middle" class="subtitle">BACK-TO-FRONT STACKING ORDER &amp; CONTINUOUS HERMITE PARALLAX CHOREOGRAPHY</text>
+
+  <!-- Legend Bar -->
+  <line x1="40" y1="102" x2="860" y2="102" stroke="#2B334C" stroke-width="1"/>
+
+  <!-- Row 1: Sky -->
+  <g class="card-row" transform="translate(40, 115)">
+    <rect width="820" height="46" rx="8" fill="#151A29" stroke="#262F48" stroke-width="1"/>
+    <rect x="8" y="10" width="34" height="26" rx="5" fill="url(#barSky)"/>
+    <text x="25" y="27" text-anchor="middle" class="tier-badge">01</text>
+    <text x="56" y="28" class="layer-name">Sky Backdrop</text>
+    <text x="250" y="28" class="layer-role">Opaque 16:9 Lilac horizon, snow mountains</text>
+    <rect x="670" y="11" width="138" height="24" rx="12" fill="#1C2337"/>
+    <text x="739" y="27" text-anchor="middle" class="motion-pill">y: 0 → 0 → -12%</text>
+  </g>
+
+  <!-- Row 2: Side Halls -->
+  <g class="card-row" transform="translate(40, 169)">
+    <rect width="820" height="46" rx="8" fill="#151A29" stroke="#262F48" stroke-width="1"/>
+    <rect x="8" y="10" width="34" height="26" rx="5" fill="url(#barMonastery)"/>
+    <text x="25" y="27" text-anchor="middle" class="tier-badge">02</text>
+    <text x="56" y="28" class="layer-name">Side Monastery Halls</text>
+    <text x="250" y="28" class="layer-role">White monastery wings revealed between trees</text>
+    <rect x="670" y="11" width="138" height="24" rx="12" fill="#1C2337"/>
+    <text x="739" y="27" text-anchor="middle" class="motion-pill">y: 0 → -15% → -60%</text>
+  </g>
+
+  <!-- Row 3: Stairs Base -->
+  <g class="card-row" transform="translate(40, 223)">
+    <rect width="820" height="46" rx="8" fill="#151A29" stroke="#262F48" stroke-width="1"/>
+    <rect x="8" y="10" width="34" height="26" rx="5" fill="url(#barStairs)"/>
+    <text x="25" y="27" text-anchor="middle" class="tier-badge">03</text>
+    <text x="56" y="28" class="layer-name">Stairs Base (Full)</text>
+    <text x="250" y="28" class="layer-role">Foundational stone staircase behind main hall</text>
+    <rect x="670" y="11" width="138" height="24" rx="12" fill="#1C2337"/>
+    <text x="739" y="27" text-anchor="middle" class="motion-pill">y: 0 → -10% → -60%</text>
+  </g>
+
+  <!-- Row 4: Hall -->
+  <g class="card-row" transform="translate(40, 277)">
+    <rect width="820" height="46" rx="8" fill="#151A29" stroke="#262F48" stroke-width="1"/>
+    <rect x="8" y="10" width="34" height="26" rx="5" fill="url(#barMonastery)"/>
+    <text x="25" y="27" text-anchor="middle" class="tier-badge">04</text>
+    <text x="56" y="28" class="layer-name">Main Temple Hall</text>
+    <text x="250" y="28" class="layer-role">Lilac snow roof with 3 small entrance monks</text>
+    <rect x="670" y="11" width="138" height="24" rx="12" fill="#1C2337"/>
+    <text x="739" y="27" text-anchor="middle" class="motion-pill">y: 0 → -10% → -60%</text>
+  </g>
+
+  <!-- Row 5: Stairs & Monks Band 2 -->
+  <g class="card-row" transform="translate(40, 331)">
+    <rect width="820" height="46" rx="8" fill="#151A29" stroke="#262F48" stroke-width="1"/>
+    <rect x="8" y="10" width="34" height="26" rx="5" fill="url(#barStairs)"/>
+    <text x="25" y="27" text-anchor="middle" class="tier-badge">05</text>
+    <text x="56" y="28" class="layer-name">Stairs &amp; Monks Band 2</text>
+    <text x="250" y="28" class="layer-role">Middle stairs (from 66% down), carries middle monks</text>
+    <rect x="670" y="11" width="138" height="24" rx="12" fill="#1C2337"/>
+    <text x="739" y="27" text-anchor="middle" class="motion-pill">y: 0 → -15% → -63%</text>
+  </g>
+
+  <!-- Row 6: Stairs & Monks Band 3 -->
+  <g class="card-row" transform="translate(40, 385)">
+    <rect width="820" height="46" rx="8" fill="#151A29" stroke="#262F48" stroke-width="1"/>
+    <rect x="8" y="10" width="34" height="26" rx="5" fill="url(#barStairs)"/>
+    <text x="25" y="27" text-anchor="middle" class="tier-badge">06</text>
+    <text x="56" y="28" class="layer-name">Stairs &amp; Monks Band 3</text>
+    <text x="250" y="28" class="layer-role">Foreground steps (72% down), rapid sliding tier</text>
+    <rect x="670" y="11" width="138" height="24" rx="12" fill="#1C2337"/>
+    <text x="739" y="27" text-anchor="middle" class="motion-pill">y: 0 → -20% → -66%</text>
+  </g>
+
+  <!-- Row 7: Larch Trees (Split) -->
+  <g class="card-row" transform="translate(40, 439)">
+    <rect width="820" height="46" rx="8" fill="#151A29" stroke="#262F48" stroke-width="1"/>
+    <rect x="8" y="10" width="34" height="26" rx="5" fill="url(#barTrees)"/>
+    <text x="25" y="27" text-anchor="middle" class="tier-badge">07</text>
+    <text x="56" y="28" class="layer-name">Frosted Larches (2 Halves)</text>
+    <text x="250" y="28" class="layer-role">Flanking trees pushed outward ±7% frame width</text>
+    <rect x="670" y="11" width="138" height="24" rx="12" fill="#1C2337"/>
+    <text x="739" y="27" text-anchor="middle" class="motion-pill">y: 0 → -20% → -80%</text>
+  </g>
+
+  <!-- Row 8: Pavilions -->
+  <g class="card-row" transform="translate(40, 493)">
+    <rect width="820" height="46" rx="8" fill="#151A29" stroke="#262F48" stroke-width="1"/>
+    <rect x="8" y="10" width="34" height="26" rx="5" fill="url(#barMonastery)"/>
+    <text x="25" y="27" text-anchor="middle" class="tier-badge">08</text>
+    <text x="56" y="28" class="layer-name">Twin White Pavilions</text>
+    <text x="250" y="28" class="layer-role">Stacked pavilion towers flanking stair terrace</text>
+    <rect x="670" y="11" width="138" height="24" rx="12" fill="#1C2337"/>
+    <text x="739" y="27" text-anchor="middle" class="motion-pill">y: 0 → -20% → -85%</text>
+  </g>
+
+  <!-- Row 9: Mid Pines -->
+  <g class="card-row" transform="translate(40, 547)">
+    <rect width="820" height="46" rx="8" fill="#151A29" stroke="#262F48" stroke-width="1"/>
+    <rect x="8" y="10" width="34" height="26" rx="5" fill="url(#barTrees)"/>
+    <text x="25" y="27" text-anchor="middle" class="tier-badge">09</text>
+    <text x="56" y="28" class="layer-name">Mid Pine Clusters</text>
+    <text x="250" y="28" class="layer-role">Mid-depth pine boughs pushed laterally ±5%</text>
+    <rect x="670" y="11" width="138" height="24" rx="12" fill="#1C2337"/>
+    <text x="739" y="27" text-anchor="middle" class="motion-pill">y: 0 → -27% → -95%</text>
+  </g>
+
+  <!-- Row 10: Near Pine Boughs -->
+  <g class="card-row" transform="translate(40, 601)">
+    <rect width="820" height="46" rx="8" fill="#151A29" stroke="#262F48" stroke-width="1"/>
+    <rect x="8" y="10" width="34" height="26" rx="5" fill="url(#barTrees)"/>
+    <text x="25" y="27" text-anchor="middle" class="tier-badge">10</text>
+    <text x="56" y="28" class="layer-name">Near Pine Boughs</text>
+    <text x="250" y="28" class="layer-role">Foreground edges pushed ±6%, rapid rise</text>
+    <rect x="670" y="11" width="138" height="24" rx="12" fill="#1C2337"/>
+    <text x="739" y="27" text-anchor="middle" class="motion-pill">y: 0 → -36% → -120%</text>
+  </g>
+
+  <!-- Row 11: Cave Group -->
+  <g class="card-row" transform="translate(40, 655)">
+    <rect width="820" height="46" rx="8" fill="#151A29" stroke="#262F48" stroke-width="1"/>
+    <rect x="8" y="10" width="34" height="26" rx="5" fill="url(#barCave)"/>
+    <text x="25" y="27" text-anchor="middle" class="tier-badge">11</text>
+    <text x="56" y="28" class="layer-name">Cave: Lake &amp; Rock Walls</text>
+    <text x="250" y="28" class="layer-role">Frozen lake torii gate + permafrost granite walls</text>
+    <rect x="670" y="11" width="138" height="24" rx="12" fill="#1C2337"/>
+    <text x="739" y="27" text-anchor="middle" class="motion-pill">y: 0.22 → 0.20 → 0</text>
+  </g>
+
+  <!-- Row 12: Arch -->
+  <g class="card-row" transform="translate(40, 709)">
+    <rect width="820" height="46" rx="8" fill="#151A29" stroke="#3D326B" stroke-width="1.2"/>
+    <rect x="8" y="10" width="34" height="26" rx="5" fill="url(#barArch)"/>
+    <text x="25" y="27" text-anchor="middle" class="tier-badge">12</text>
+    <text x="56" y="28" class="layer-name" fill="#CBBFE8">Natural Ice-Rock Arch</text>
+    <text x="250" y="28" class="layer-role">Rises from below, zooms 1.75× into cave mouth</text>
+    <rect x="670" y="11" width="138" height="24" rx="12" fill="#241B40"/>
+    <text x="739" y="27" text-anchor="middle" class="motion-pill" fill="#C5B3F2">zoom 1.75× (Key C)</text>
+  </g>
+
+  <!-- Row 13: Flags -->
+  <g class="card-row" transform="translate(40, 763)">
+    <rect width="820" height="46" rx="8" fill="#151A29" stroke="#482650" stroke-width="1.2"/>
+    <rect x="8" y="10" width="34" height="26" rx="5" fill="url(#barFlags)"/>
+    <text x="25" y="27" text-anchor="middle" class="tier-badge">13</text>
+    <text x="56" y="28" class="layer-name" fill="#E8C4F5">Hanging Prayer Flags</text>
+    <text x="250" y="28" class="layer-role">Pale violet textiles, fades in 0.55 → 0.90</text>
+    <rect x="670" y="11" width="138" height="24" rx="12" fill="#2B1533"/>
+    <text x="739" y="27" text-anchor="middle" class="motion-pill" fill="#E0B6F0">opacity 0 → 1</text>
+  </g>
+</svg>
