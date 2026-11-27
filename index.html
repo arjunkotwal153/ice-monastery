@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+     <meta charset="utf-8">
+     <meta name="viewport" content="width=device-width, initial-scale=1">
+     <title>Frostgate Kitchen</title>
+     <link rel="stylesheet" href="style.css">
+     <script src="https://cdn.jsdelivr.net/npm/lenis@1.1.13/dist/lenis.min.js"></script>
+</head>
+
+<body>
+     <main class="dive" id="dive">
+          <div class="stage">
+               <div class="card" id="card">
+                    <div class="frame" id="frame">
+                         <!-- Layer 1: Sky -->
+                         <img class="layer" id="layer-sky" alt="" decoding="async"
+                              src="https://images.higgs.ai/?default=1&output=webp&url=https%3A%2F%2Fd8j0ntlcm91z4.cloudfront.net%2Fuser_38xzZboKViGWJOttwIXH07lWA1P%2Fhf_20261124_032051_b03be317-55bc-49c0-9643-583fc5604213.png&w=2688&q=85">
+
+                         <!-- Layer 2: Side halls -->
+                         <img class="layer" id="layer-side" alt="" decoding="async"
+                              src="https://images.higgs.ai/?default=1&output=webp&url=https%3A%2F%2Fd8j0ntlcm91z4.cloudfront.net%2Fuser_38xzZboKViGWJOttwIXH07lWA1P%2Fhf_20261124_032150_6a19ddba-1bad-419f-9e29-dca0828c11eb.png&w=2688&q=85">
+
+                         <!-- Layer 3: Stairs (base, full image) -->
+                         <img class="layer" id="layer-stairs-base" alt="" decoding="async"
+                              src="https://images.higgs.ai/?default=1&output=webp&url=https%3A%2F%2Fd8j0ntlcm91z4.cloudfront.net%2Fuser_38xzZboKViGWJOttwIXH07lWA1P%2Fhf_20261124_050711_a8f1e754-6cb0-4763-b6a4-e7acd19f6d16.png&w=2688&q=85">
+
+                         <!-- Layer 4: Hall -->
+                         <img class="layer" id="layer-hall" alt="" decoding="async"
+                              src="https://images.higgs.ai/?default=1&output=webp&url=https%3A%2F%2Fd8j0ntlcm91z4.cloudfront.net%2Fuser_38xzZboKViGWJOttwIXH07lWA1P%2Fhf_20261124_032131_a39a98b6-be3d-473c-a0a1-5ad2850557e7.png&w=2688&q=85">
+
+                         <!-- Layer 5: Stairs band 2 -->
+                         <img class="layer" id="layer-stairs-b2" alt="" decoding="async"
+                              src="https://images.higgs.ai/?default=1&output=webp&url=https%3A%2F%2Fd8j0ntlcm91z4.cloudfront.net%2Fuser_38xzZboKViGWJOttwIXH07lWA1P%2Fhf_20261124_050711_a8f1e754-6cb0-4763-b6a4-e7acd19f6d16.png&w=2688&q=85">
+
+                         <!-- Layer 6: People band 2 -->
+                         <img class="layer" id="layer-people-b2" alt="" decoding="async"
+                              src="https://images.higgs.ai/?default=1&output=webp&url=https%3A%2F%2Fd8j0ntlcm91z4.cloudfront.net%2Fuser_38xzZboKViGWJOttwIXH07lWA1P%2Fhf_20261124_050913_015b6505-badf-4834-b44e-dca4af03c966.png&w=2688&q=85">
+
+                         <!-- Layer 7: Stairs band 3 -->
+                         <img class="layer" id="layer-stairs-b3" alt="" decoding="async"
+                              src="https://images.higgs.ai/?default=1&output=webp&url=https%3A%2F%2Fd8j0ntlcm91z4.cloudfront.net%2Fuser_38xzZboKViGWJOttwIXH07lWA1P%2Fhf_20261124_050711_a8f1e754-6cb0-4763-b6a4-e7acd19f6d16.png&w=2688&q=85">
+
+                         <!-- Layer 8: People band 3 -->
+                         <img class="layer" id="layer-people-b3" alt="" decoding="async"
+                              src="https://images.higgs.ai/?default=1&output=webp&url=https%3A%2F%2Fd8j0ntlcm91z4.cloudfront.net%2Fuser_38xzZboKViGWJOttwIXH07lWA1P%2Fhf_20261124_050913_015b6505-badf-4834-b44e-dca4af03c966.png&w=2688&q=85">
+
+                         <!-- Layer 9 & 10: Larch (left half and right half) -->
+                         <img class="layer half-left" id="layer-larch-l" alt="" decoding="async"
+                              src="https://images.higgs.ai/?default=1&output=webp&url=https%3A%2F%2Fd8j0ntlcm91z4.cloudfront.net%2Fuser_38xzZboKViGWJOttwIXH07lWA1P%2Fhf_20261124_032234_5b1a89ba-826e-4bdd-9416-0faf5b650f82.png&w=2688&q=85">
+                         <img class="layer half-right" id="layer-larch-r" alt="" decoding="async"
+                              src="https://images.higgs.ai/?default=1&output=webp&url=https%3A%2F%2Fd8j0ntlcm91z4.cloudfront.net%2Fuser_38xzZboKViGWJOttwIXH07lWA1P%2Fhf_20261124_032234_5b1a89ba-826e-4bdd-9416-0faf5b650f82.png&w=2688&q=85">
+
+                         <!-- Layer 11: Pavilions -->
+                         <img class="layer" id="layer-pav" alt="" decoding="async"
+                              src="https://images.higgs.ai/?default=1&output=webp&url=https%3A%2F%2Fd8j0ntlcm91z4.cloudfront.net%2Fuser_38xzZboKViGWJOttwIXH07lWA1P%2Fhf_20261124_032301_6b8aa813-522f-412c-b90d-0bfaf40c7590.png&w=2688&q=85">
+
+                         <!-- Layer 12 & 13: Mid pines (left half and right half) -->
+                         <img class="layer half-left" id="layer-mid-l" alt="" decoding="async"
+                              src="https://images.higgs.ai/?default=1&output=webp&url=https%3A%2F%2Fd8j0ntlcm91z4.cloudfront.net%2Fuser_38xzZboKViGWJOttwIXH07lWA1P%2Fhf_20261124_032324_f9cb6fb0-9f9d-4f42-adcb-cfeae0e153da.png&w=2688&q=85">
+                         <img class="layer half-right" id="layer-mid-r" alt="" decoding="async"
+                              src="https://images.higgs.ai/?default=1&output=webp&url=https%3A%2F%2Fd8j0ntlcm91z4.cloudfront.net%2Fuser_38xzZboKViGWJOttwIXH07lWA1P%2Fhf_20261124_032324_f9cb6fb0-9f9d-4f42-adcb-cfeae0e153da.png&w=2688&q=85">
+
+                         <!-- Layer 14 & 15: Near pine boughs (left half and right half) -->
+                         <img class="layer half-left" id="layer-near-l" alt="" decoding="async"
+                              src="https://images.higgs.ai/?default=1&output=webp&url=https%3A%2F%2Fd8j0ntlcm91z4.cloudfront.net%2Fuser_38xzZboKViGWJOttwIXH07lWA1P%2Fhf_20261124_032346_c94ad70e-0a0f-4a4e-99f8-39e0200da791.png&w=2688&q=85">
+                         <img class="layer half-right" id="layer-near-r" alt="" decoding="async"
+                              src="https://images.higgs.ai/?default=1&output=webp&url=https%3A%2F%2Fd8j0ntlcm91z4.cloudfront.net%2Fuser_38xzZboKViGWJOttwIXH07lWA1P%2Fhf_20261124_032346_c94ad70e-0a0f-4a4e-99f8-39e0200da791.png&w=2688&q=85">
+
+                         <!-- Group: Cave -->
+                         <div class="cave" id="cave">
+                              <div class="cave-in" id="cave-in">
+                                   <!-- Layer 16: Lake -->
+                                   <img class="layer" id="layer-lake" alt="" decoding="async"
+                                        src="https://images.higgs.ai/?default=1&output=webp&url=https%3A%2F%2Fd8j0ntlcm91z4.cloudfront.net%2Fuser_38xzZboKViGWJOttwIXH07lWA1P%2Fhf_20261124_032412_9f658303-9bca-4653-a7e8-7fcb3788f887.png&w=2688&q=85">
+                              </div>
+                              <!-- Layer 17: Cave walls -->
+                              <img class="layer" id="layer-walls" alt="" decoding="async"
+                                   src="https://images.higgs.ai/?default=1&output=webp&url=https%3A%2F%2Fd8j0ntlcm91z4.cloudfront.net%2Fuser_38xzZboKViGWJOttwIXH07lWA1P%2Fhf_20261124_032423_d01ee5a9-9ec6-424c-93bb-9972ecf2f3cf.png&w=2688&q=85">
+                         </div>
+
+                         <!-- Layer 18: Arch -->
+                         <img class="layer" id="layer-arch" alt="" decoding="async"
+                              src="https://images.higgs.ai/?default=1&output=webp&url=https%3A%2F%2Fd8j0ntlcm91z4.cloudfront.net%2Fuser_38xzZboKViGWJOttwIXH07lWA1P%2Fhf_20261124_025152_784dec8b-ad51-476d-9e19-dbca11ca8d01.png&w=2688&q=85">
+
+                         <!-- Layer 19: Prayer flags -->
+                         <img class="layer" id="layer-flags" alt="" decoding="async"
+                              src="https://images.higgs.ai/?default=1&output=webp&url=https%3A%2F%2Fd8j0ntlcm91z4.cloudfront.net%2Fuser_38xzZboKViGWJOttwIXH07lWA1P%2Fhf_20261124_032437_291e3d42-e769-437c-abcf-ecf2965a8feb.png&w=2688&q=85">
+                    </div>
+
+                    <!-- Navigation -->
+                    <nav class="nav" aria-label="Main">
+                              <a href="broth.html" class="nav-item">BROTH</a>
+                              <a href="smoked.html" class="nav-item">SMOKED</a>
+                              <a href="breads.html" class="nav-item">BREADS</a>
+                              <a href="index.html" class="nav-item nav-logo" aria-label="Frostgate Kitchen home">
+                                   <svg viewBox="0 0 48 22" fill="none" stroke="currentColor" stroke-width="1.4"
+                                        stroke-linecap="round" stroke-linejoin="round">
+                                        <path d="M1 21 L15 4 L24 14 L31 7 L47 21" />
+                                        <path d="M10 21 L15 15 L19 21" />
+                                        <path d="M27 21 L31 16 L36 21" />
+                                   </svg>
+                              </a>
+                              <a href="cellar.html" class="nav-item">CELLAR</a>
+                              <a href="sauna.html" class="nav-item">SAUNA</a>
+                              <a href="team.html" class="nav-item">TEAM</a>
+                    </nav>
+               </div>
+          </div>
+     </main>
+
+     <script src="script.js"></script>
+</body>
+
+</html>
